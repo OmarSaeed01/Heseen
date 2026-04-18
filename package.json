@@ -1,0 +1,12 @@
+{
+  "name": "finance-flow-system",
+  "private": true,
+  "version": "1.0.0",
+  "packageManager": "pnpm@10.28.0",
+  "scripts": {
+    "dev": "node tools/run-pnpm.cjs --parallel --filter @finance-flow/api --filter @finance-flow/web dev",
+    "build": "node tools/run-pnpm.cjs -r build",
+    "test": "node tools/run-pnpm.cjs --filter @finance-flow/api test",
+    "lint": "node tools/run-pnpm.cjs -r lint"
+  }
+}
